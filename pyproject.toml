@@ -9,7 +9,7 @@ description = "Stock control with a movement-ledger design: products, suppliers,
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Umer Hashmi" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = ["fastapi>=0.110", "uvicorn[standard]>=0.27", "pydantic>=2.6"]
 
 [project.optional-dependencies]
